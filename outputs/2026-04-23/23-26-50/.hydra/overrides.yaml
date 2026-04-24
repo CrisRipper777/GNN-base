@@ -1,0 +1,5 @@
+- dataset=sports_copurchase
+- task=lp
+- model=mlp
+- dataset.feat_name=clip
+- device=cuda:2

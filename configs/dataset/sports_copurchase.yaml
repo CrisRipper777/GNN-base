@@ -1,0 +1,12 @@
+name: sports-copurchase
+format: mm_graph
+data_root: /data1/guoquanjiang/yuanhf/data
+task_type: lp
+
+split_path: ${dataset.data_root}/${dataset.name}/lp-edge-split.pt
+
+feat_name: clip
+feature_path: ${dataset.data_root}/${dataset.name}/${dataset.feat_name}_feat.pt
+
+undirected: true
+self_loop: false

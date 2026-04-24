@@ -1,0 +1,4 @@
+- dataset=ele_fashion
+- task=nc
+- model=gcn
+- device=cuda:3

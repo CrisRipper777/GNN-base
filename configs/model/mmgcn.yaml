@@ -1,0 +1,17 @@
+name: MMGCN
+num_layers: 2
+hidden_dim: 64
+dropout: 0.5
+
+# Modality split: v_dim = visual feature dim (first v_dim columns of x)
+# null means auto-split at midpoint (e.g., 768+768 for t5vit)
+v_dim: null
+
+# Latent projection dims (visual branch uses 256 by default, text has none)
+v_latent: 256
+t_latent: null
+
+# MMGCN-specific
+aggr_mode: add
+has_id: true
+num_nodes: null  # auto-detected at runtime

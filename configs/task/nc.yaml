@@ -1,0 +1,11 @@
+name: nc
+n_epochs: 300
+lr: 5e-3
+weight_decay: 1e-5
+n_runs: 3
+batch_size: 1024
+num_neighbors: 25
+num_workers: 4
+patience: 25
+log_every: 10
+selection_metric: acc

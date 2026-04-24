@@ -1,0 +1,6 @@
+name: GAT
+num_layers: 3
+hidden_dim: 256
+dropout: 0.1
+heads: 3
+att_dropout: 0.1

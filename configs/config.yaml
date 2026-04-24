@@ -1,0 +1,8 @@
+defaults:
+  - task: nc
+  - model: gcn
+  - dataset: books_nc
+  - _self_
+
+seed: 42
+device: "cuda:0"

@@ -1,0 +1,14 @@
+name: books-nc
+format: mm_graph
+data_root: /data1/guoquanjiang/yuanhf/data
+task_type: nc
+
+graph_path: ${dataset.data_root}/${dataset.name}/nc_edges-nodeid.pt
+label_path: ${dataset.data_root}/${dataset.name}/labels-w-missing.pt
+split_path: ${dataset.data_root}/${dataset.name}/split.pt
+
+feat_name: clip
+feature_path: ${dataset.data_root}/${dataset.name}/${dataset.feat_name}_feat.pt
+
+undirected: true
+self_loop: true

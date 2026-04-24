@@ -1,0 +1,13 @@
+name: Reddit-S
+format: magb
+data_root: /data1/guoquanjiang/yuanhf/data
+task_type: nc
+
+graph_path: ${dataset.data_root}/Reddit-S/RedditSGraph.pt
+split_path: ${dataset.data_root}/Reddit-S/magbaseline_nc_split_seed43_tr600_va200.pt
+
+v_feature_path: ${dataset.data_root}/Reddit-S/ImageFeature/RedditS_openai_clip-vit-large-patch14.npy
+t_feature_path: ${dataset.data_root}/Reddit-S/TextFeature/RedditS_roberta_base_100_mean.npy
+
+undirected: true
+self_loop: true

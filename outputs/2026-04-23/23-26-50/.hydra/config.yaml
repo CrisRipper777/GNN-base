@@ -1,0 +1,34 @@
+task:
+  name: lp
+  n_epochs: 50
+  lr: 0.001
+  weight_decay: 1.0e-05
+  n_runs: 3
+  batch_size: 2048
+  num_neighbors: 15
+  patience: 20
+  predictor_hidden: 256
+  predictor_layers: 3
+  predictor_dropout: 0.02
+  k_list:
+  - 1
+  - 3
+  - 10
+  eval_batch_size: 8192
+model:
+  name: MLP
+  num_layers: 2
+  hidden_dim: 128
+  dropout: 0.5
+dataset:
+  name: sports-copurchase
+  format: mm_graph
+  data_root: /data1/guoquanjiang/yuanhf/data
+  task_type: lp
+  split_path: ${dataset.data_root}/${dataset.name}/lp-edge-split.pt
+  feat_name: clip
+  feature_path: ${dataset.data_root}/${dataset.name}/${dataset.feat_name}_feat.pt
+  undirected: true
+  self_loop: false
+seed: 42
+device: cuda:2

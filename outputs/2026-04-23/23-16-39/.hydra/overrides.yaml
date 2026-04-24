@@ -1,0 +1,5 @@
+- dataset=ele_fashion
+- task=nc
+- model=mlp
+- dataset.feat_name=clip
+- device=cuda:3
